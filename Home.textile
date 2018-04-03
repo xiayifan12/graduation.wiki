@@ -3,4 +3,4 @@ Welcome to the graduation wiki!
 督促一下自己做毕设的进度，每天记录一下做了些什么吧。。
 
 4.2  对照http://www.cnblogs.com/Finley/p/5946000.html 的博文，初步搭建了一个bp神经网络，目前仍需解决的问题是excel文件的读取问题
-4.3  
+4.3  学习xlrd的excel读取接口，完成excel文件数据读取部分的代码（获取data set），神经网络qoe评价模型架构基本完成，目前需考虑测试方案测试评价结果，优化hidden层的神经元个数
