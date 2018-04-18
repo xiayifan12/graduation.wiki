@@ -13,3 +13,5 @@ Welcome to the graduation wiki!
 4.12 中期报告完成
 4.14-4.15 在家摸鱼.....
 4.13、16 调试过程中，引入动量因子更新权重规则，有着良好的效果，能够跳出局部最优的情况 此外，在multipleHidden分支本着开放封闭原则，在原3层BP神经网络的代码结构基础上，引入可修改隐含层数量的机制，目前代码已完成，有待调试，期待能有很好的结果。
+4.17 做ppt
+4.18 中期答辩，开始SDN之旅。选用了集成好mininet、opendaylight的虚拟机：下载地址https://pan.baidu.com/s/1pJNQpdx
